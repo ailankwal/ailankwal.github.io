@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>标记了无情道师尊_无道心玄门修仙设定_宗门剧情世界观解析</title>
+<meta name="description" content="标记了无情道师尊：带你了解无道心玄门的宗门背景、人物设定与剧情脉络，深入解析无情道内的道心观与修行法则。">
+<meta name="keywords" content="标记了无情道师尊,无情道,玄门,道心,宗门设定">
+<meta name="author" content="无道心玄门">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://wudaoxin-xuanmen.example/">
+<meta property="og:title" content="标记了无情道师尊｜无道心玄门">
+<meta property="og:description" content="标记了无情道师尊：无道心玄门的宗门背景、人物设定与剧情脉络解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#16222e;
+  --ink-soft:#3c4c5c;
+  --main:#1f6f7a;
+  --main-deep:#134a55;
+  --main-light:#dff0f1;
+  --accent:#c9762e;
+  --accent-soft:#f6e8d8;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --line:#d7e2e5;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,34,46,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;font-weight:700;color:var(--ink);}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:6px;top:6px;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--main-deep);letter-spacing:.5px;flex:0 0 auto;}
+.logo .mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#eef9f9,var(--main) 70%);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  box-shadow:0 2px 8px rgba(31,111,122,.35);
+}
+nav.main{margin-left:auto;}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:.3rem;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.92rem;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--main-light);color:var(--main-deep);text-decoration:none;}
+.burger{
+  margin-left:auto;display:none;width:2.6rem;height:2.6rem;border:1px solid var(--line);
+  background:#fff;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);position:relative;}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:100%;height:2px;background:var(--ink);}
+.burger span::before{top:-6px;}
+.burger span::after{top:6px;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(130deg,#0f3d46 0%,#1f6f7a 55%,#2b8d97 100%);
+  color:#eaf6f6;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 45%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;padding:.3rem .8rem;border:1px solid rgba(255,255,255,.45);border-radius:999px;margin-bottom:1rem;}
+.hero h1{font-size:clamp(1.8rem,1.1rem + 2.6vw,3rem);margin:0 0 .9rem;color:#fff;}
+.hero p.lead{font-size:clamp(1rem,.95rem + .3vw,1.12rem);color:#d7ecec;max-width:52ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(201,118,46,.38);}
+.btn-primary:hover{transform:translateY(-2px);background:#b96724;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(6,32,38,.45);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.25);}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats span{font-size:.85rem;color:#c3dfdf;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.4rem,1.1rem + 1.1vw,2rem);margin:0 0 .6rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.alt{background:#eef4f5;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(22,34,46,.14);border-color:var(--main);}
+.card h3{margin:.4rem 0 .5rem;font-size:1.05rem;}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.tag{
+  display:inline-block;font-size:.72rem;letter-spacing:.08em;padding:.18rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a4f17;font-weight:600;
+}
+.card .thumb{border-radius:10px;overflow:hidden;margin-bottom:1rem;border:1px solid var(--line);}
+.card .thumb img{transition:transform .35s;}
+.card:hover .thumb img{transform:scale(1.04);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-deep);}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;background:#fff;
+}
+.search-box input{border:0;outline:0;font-size:.9rem;min-width:12rem;background:transparent;color:var(--ink);}
+.search-box button{border:0;background:var(--main);color:#fff;border-radius:999px;padding:.35rem .9rem;cursor:pointer;font-size:.85rem;}
+.no-result{display:none;padding:1rem;border-radius:10px;background:var(--accent-soft);color:#8a4f17;font-size:.92rem;}
+
+/* article list */
+.post{display:grid;grid-template-columns:150px 1fr;gap:1.1rem;align-items:start;padding:1.2rem;border-bottom:1px dashed var(--line);}
+.post:last-child{border-bottom:0;}
+.post-thumb{border-radius:10px;overflow:hidden;border:1px solid var(--line);}
+.post h3{margin:0 0 .4rem;font-size:1.06rem;}
+.post p{margin:0 0 .7rem;color:var(--ink-soft);font-size:.93rem;}
+.meta{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.8rem;color:#5b6b7a;align-items:center;}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem;}
+.act{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;display:inline-flex;gap:.35rem;align-items:center;transition:.2s;
+}
+.act:hover{border-color:var(--main);color:var(--main-deep);}
+.act.on{background:var(--main-light);border-color:var(--main);color:var(--main-deep);font-weight:600;}
+.act.liked{border-color:#d2564f;color:#b53b34;background:#fdeceb;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:.45rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--main),var(--accent));}
+.timeline li{position:relative;padding:0 0 1.4rem 1rem;}
+.timeline li::before{content:"";position:absolute;left:-1.36rem;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;background:#fff;border:3px solid var(--main);}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;}
+.timeline .when{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+.timeline p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.93rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--main-light);}
+.faq-q .plus{color:var(--main);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,#134a55,#1f6f7a);
+  color:#e9f5f5;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center;
+}
+.band .seal{
+  width:4.2rem;height:4.2rem;border-radius:14px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;font-size:1.5rem;font-weight:800;
+}
+.band blockquote{margin:0;font-size:clamp(1rem,.95rem + .4vw,1.2rem);line-height:1.8;}
+.band cite{display:block;margin-top:.6rem;font-style:normal;font-size:.85rem;color:#bcdcdc;}
+
+/* footer */
+footer.site{background:#102b33;color:#c3d6da;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.4rem;}
+footer a{color:#c3d6da;}
+footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9ae;}
+
+/* floating */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.55rem;z-index:60;}
+.float-tools button,.float-tools a{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--main-deep);cursor:pointer;display:grid;place-items:center;font-size:.78rem;font-weight:700;
+  box-shadow:var(--shadow);transition:.2s;
+}
+.float-tools button:hover,.float-tools a:hover{background:var(--main);color:#fff;border-color:var(--main);text-decoration:none;}
+#toTop{opacity:0;pointer-events:none;}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16222e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,25,30,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;}
+.modal p{color:var(--ink-soft);font-size:.94rem;}
+.modal .close{
+  float:right;border:0;background:var(--main-light);color:var(--main-deep);border-radius:50%;
+  width:2.1rem;height:2.1rem;cursor:pointer;font-size:1rem;font-weight:700;
+}
+.form-row{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.8rem;}
+.form-row input,.form-row textarea{border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;}
+.form-row textarea{min-height:5rem;resize:vertical;}
+
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:768px){
+  .burger{display:flex;}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.1rem;}
+  nav.main a{padding:.7rem .8rem;border-radius:10px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .post{grid-template-columns:1fr;}
+  .post-thumb{max-height:12rem;overflow:hidden;}
+  .band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{min-width:0;flex:1;}
+  .hero-stats{gap:1rem;}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="mark">道</span>无道心玄门</div>
+    <button class="burger" id="burger" aria-label="展开或收起导航" aria-expanded="false"><span></span></button>
+    <nav class="main" id="nav" aria-label="站点导航">
+      <ul>
+        <li><a href="#about">宗门概览</a></li>
+        <li><a href="#doctrine">道心法则</a></li>
+        <li><a href="#archive">剧情档案</a></li>
+        <li><a href="#timeline">编年脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">无道心玄门 · 宗门设定档案</span>
+        <h1>标记了无情道师尊</h1>
+        <p class="lead">在无道心玄门，弟子入门第一件事不是学剑，而是学会把心放进一只看不见的匣子。标记了无情道师尊，是玄门百年里最受争议、也最被弟子悄悄传颂的一段师徒记录：师父修的是无情道，弟子守的是道心印，两人之间的那点温度，从未写在宗门典籍里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">查看剧情档案</a>
+          <a class="btn btn-ghost" href="#doctrine">读懂道心法则</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>314</b><span>归档卷宗</span></div>
+          <div><b>9</b><span>代传道师尊</span></div>
+          <div><b>72</b><span>年道心纪年</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/xuandao-teacher/900/640" alt="无道心玄门山门云海与观道台全景" loading="lazy" width="900" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>宗门概览：一座以“静”为戒律的玄门</h2>
+        <p>无道心玄门坐落在东岭云脊之上，观道台悬于两崖之间，晨雾未散时，整座山门像一块沉在水底的青玉。宗门以无情道立宗，却从不以冷硬示人——它的戒律并不写在石碑上，而写在每一位弟子每日卯时的呼吸里。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">山门格局</span>
+          <h3>三重台与一道回廊</h3>
+          <p>观道台、藏心台、照镜台依山势层叠，中间以一条曲折回廊相连。回廊不计步数，弟子行走其间需自问当日所动之念；长阶尽头不设匾额，只在石面上刻着一句“心动即记录”。</p>
+        </article>
+        <article class="card">
+          <span class="tag">传道制度</span>
+          <h3>一师一徒，三代不换</h3>
+          <p>玄门讲究师徒相看三年、定契九年。标记了无情道师尊的传承，正是在这样的长周期里形成的：师尊不授课，只让弟子旁听；弟子不问道，只在月下记录道心印的变化。</p>
+        </article>
+        <article class="card">
+          <span class="tag">作息日常</span>
+          <h3>卯时执笔，申时静观</h3>
+          <p>卯时登台执笔，写下前一夜的梦与念头；申时入静，观自身道心印是否发亮。玄门认为，标记的深浅并不代表强弱，能照见自己那一瞬动摇的弟子，才称得上入门。</p>
+        </article>
+        <article class="card">
+          <span class="tag">外部往来</span>
+          <h3>与山下三镇的默契</h3>
+          <p>玄门不设闭关之令，山下三镇每逢雪前送盐米上山，换来御寒的炭符与一份可以治头疼的静心方。人间烟火与道门清冷，在这条山道上交换了七十年。</p>
+        </article>
+        <article class="card">
+          <span class="tag">评议机制</span>
+          <h3>道心评议不举手</h3>
+          <p>每年霜降的评议不看谁的印更亮，只看谁能把一年中最失态的一次情绪如实讲出。讲不清的继续留台，讲得清的反而是可以下山的人。</p>
+        </article>
+        <article class="card">
+          <span class="tag">器物传承</span>
+          <h3>一支旧笔与半盏灯</h3>
+          <p>掌门传下的不是剑，而是一支笔杆削短了半寸的旧笔和半盏铜灯。笔用来记念，灯用来看心。标记了无情道师尊的第一笔，就落在这盏灯照过的纸上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="doctrine" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>道心法则：无情道的四个关键词</h2>
+        <p>许多人误以为无情道是“不能有情”，玄门典籍给出的答案更细：无情道要求的是不被情牵着走，而不是把情挖掉。以下四条，是标记了无情道师尊这一支传承最常被弟子引用的解读。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、标记：看见动摇的那一刻</h3>
+          <p>道心印不是徽记，而是一种记录。它会在弟子情绪最不设防时亮起，如同在纸上落下一枚浅印。玄门从不要求弟子消灭这道印记，只要求能准确说出它为何亮、何时亮、指向谁。</p>
+        </article>
+        <article class="card">
+          <h3>二、留白：不急着解释动机</h3>
+          <p>师尊常让弟子把话留半句。无情道讲求余地，若一切情绪都要立刻定性，反而更容易被情绪吞没。留白不是逃避，而是给自己留出第二次观察的机会。</p>
+        </article>
+        <article class="card">
+          <h3>三、照见：先认出自己，再谈克制</h3>
+          <p>克制的对象是行为，不是内心。照镜台的规矩很朴素：照见即算数。能承认“我此刻很在意”，比用一句“无妨”掩盖要难得多，也稳得多。</p>
+        </article>
+        <article class="card">
+          <h3>四、同行：关系是道的一部分</h3>
+          <p>玄门不鼓励孤绝。对标记了无情道师尊这支修行来说，师徒同行本身就是修炼场。彼此的存在提醒对方，心可以被看见，而不必被否定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>剧情档案：记录、旁述与解读</h2>
+        <p>以下档案均来自无道心玄门公开卷宗与弟子手记，按关键词标签检索即可查看，也可直接输入短语进行筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="全部">全部</button>
+        <button class="chip" data-filter="师徒">师徒</button>
+        <button class="chip" data-filter="道心">道心</button>
+        <button class="chip" data-filter="宗门">宗门</button>
+        <button class="chip" data-filter="器物">器物</button>
+        <form class="search-box" role="search" id="searchForm">
+          <input type="search" id="q" placeholder="筛选档案关键词，如“道心印”" aria-label="筛选档案关键词">
+          <button type="submit">筛选</button>
+        </form>
+      </div>
+
+      <div class="card" id="archiveList" style="padding:.4rem 1.4rem;">
+        <article class="post" data-tags="师徒,道心">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/xuandao-1/300/210" alt="观道台上烛火与摊开的道心记录册" loading="lazy" width="300" height="210">
+          </div>
+          <div>
+            <h3>卷宗一：第一次落印是在霜降前夜</h3>
+            <p>那晚山上风大，弟子的笔三次写错同一行字。师尊没有纠正，只把灯芯拨亮了一点。第二天记录册上多了一行小字：“念起于畏，不在人。”多年后弟子说，这一句比任何剑招都受用——标记了无情道师尊的那支传承，正是从这盏灯下开始的。</p>
+            <div class="meta"><span>归档：霜降纪年第七载</span><span>手记编号 xd-0041</span></div>
+            <div class="actions">
+              <button class="act like" data-n="86">♥ 喜欢 <span class="n">86</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="道心,器物">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/xuandao-2/300/210" alt="铜灯与一支削短的旧笔放置在木质案几上" loading="lazy" width="300" height="210">
+          </div>
+          <div>
+            <h3>卷宗二：半盏灯照心，笔杆为何削短半寸</h3>
+            <p>笔杆削短，是历代掌门的规矩：笔短一寸，落笔便稳一分，也提醒写字的人，记录不是发泄，而是留证。弟子问旧笔可换新否，师尊答：“能用就留着。”这支笔后来成了标记了无情道师尊最常被提起的物件，笔尖磨秃处，恰好是每一次犹豫的落点。</p>
+            <div class="meta"><span>归档：器物志第十七条</span><span>手记编号 xd-0128</span></div>
+            <div class="actions">
+              <button class="act like" data-n="64">♥ 喜欢 <span class="n">64</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="师徒,宗门">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/xuandao-3/300/210" alt="山道石阶上两名玄门弟子背影与远处云雾" loading="lazy" width="300" height="210">
+          </div>
+          <div>
+            <h3>卷宗三：三年不授课，只让弟子旁听</h3>
+            <p>玄门的传授方式看上去冷淡：师尊守观，弟子在廊下抄经。可弟子回忆，三年里师尊每次翻书停顿的位置都一样，停顿处正是他自己当年最难越过的那一页。所谓传道，有时只是安静地陪另一个人看同一段路。标记了无情道师尊的意义，也许就藏在这些不说话的停顿里。</p>
+            <div class="meta"><span>归档：宗门规制汇编</span><span>手记编号 xd-0203</span></div>
+            <div class="actions">
+              <button class="act like" data-n="121">♥ 喜欢 <span class="n">121</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="道心,师徒">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/xuandao-4/300/210" alt="照镜台上空镜映出山色与云层" loading="lazy" width="300" height="210">
+          </div>
+          <div>
+            <h3>卷宗四：照镜台的第一课是承认在意</h3>
+            <p>有弟子在镜前站了整晚，只为把“我其实很在乎师尊是否记得我的名字”说出口。说完之后，道心印反而淡了。玄门解释说，印的明暗与情绪浓度有关，与对错无关。承认让人松弛，松弛之后，标记才不再刺眼。</p>
+            <div class="meta"><span>归档：照镜台纪要</span><span>手记编号 xd-0257</span></div>
+            <div class="actions">
+              <button class="act like" data-n="95">♥ 喜欢 <span class="n">95</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="宗门,器物">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/xuandao-5/300/210" alt="山下小镇雪前送盐米上山的山道景象" loading="lazy" width="300" height="210">
+          </div>
+          <div>
+            <h3>卷宗五：雪前送盐，七十年的一桩旧约定</h3>
+            <p>山下三镇的老人说，玄门从不收供奉，只收盐米；回礼也简单，一张写着静心方的纸。这种往来不热闹，却让山门与人间有了实感的连接。标记了无情道师尊所在的这支传承，后来被山下人称为“收盐不收香”的一门，听起来寡淡，其实是对彼此都最稳妥的相处方式。</p>
+            <div class="meta"><span>归档：山下三镇口述史</span><span>手记编号 xd-0310</span></div>
+            <div class="actions">
+              <button class="act like" data-n="73">♥ 喜欢 <span class="n">73</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="道心,宗门">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/xuandao-6/300/210" alt="霜降夜观道台上一群弟子围坐评议" loading="lazy" width="300" height="210">
+          </div>
+          <div>
+            <h3>卷宗六：霜降评议，讲不清的继续留台</h3>
+            <p>评议上没有人举手投票，只有一盏灯从一人传到下一人。灯到谁手里，谁就讲自己这一年最难受的一次经历。讲完吹灯，灯灭了并不代表结束，第二年还会有人接着问：“那次之后你好了吗？”</p>
+            <div class="meta"><span>归档：年度评议实录</span><span>手记编号 xd-0344</span></div>
+            <div class="actions">
+              <button class="act like" data-n="58">♥ 喜欢 <span class="n">58</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的档案，试试“师徒”“道心印”或“器物”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>编年脉络：从山门初立到如今</h2>
+        <p>这份时间线整理了无道心玄门与标记了无情道师尊传承相关的九个节点，供了解世界观背景者按年对照参考。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li><span class="when">纪年元载</span><h3>观道台落成，玄门初立</h3><p>首任掌门立下“不设匾额”的规矩，只在石面刻下“心动即记录”五字，此后成为玄门最核心的戒律来源。</p></li>
+          <li><span class="when">纪年第九载</span><h3>半盏铜灯传入宗门</h3><p>铜灯最初是山下铁匠所赠，后来成为弟子夜读与照心的唯一灯具，也就是标记了无情道师尊这一支最常使用的器物。</p></li>
+          <li><span class="when">纪年第二十二载</span><h3>道心印制度确立</h3><p>玄门正式以道心印替代旧有的记名木牌，主张“印记只记此时，不评将来”，减少了弟子之间的攀比。</p></li>
+          <li><span class="when">纪年第三十八载</span><h3>照镜台增建</h3><p>照镜台建成后，玄门开始执行“照见即算数”的规矩，也是此后所有情绪记录得以公开讨论的前提。</p></li>
+          <li><span class="when">纪年第五十一载</span><h3>山下三镇旧约重订</h3><p>雪前送盐的约定被重新写清，玄门不收香火只收盐米的做法自此固定下来，延续至今。</p></li>
+        </ol>
+        <ol class="timeline">
+          <li><span class="when">纪年第五十六载</span><h3>九代师尊登观道台</h3><p>这位师尊以“少言、少断”闻名，门下弟子在三年内多数无法适应，却也正是他最先把“留白”写入传道条目。</p></li>
+          <li><span class="when">纪年第五十九载</span><h3>第一位弟子落印</h3><p>霜降前夜的第一次道心印记录，成为标记了无情道师尊传承的开端，也是玄门卷宗里被引用最多的一页。</p></li>
+          <li><span class="when">纪年第六十四载</span><h3>旧笔削短半寸</h3><p>师尊将旧笔削短半寸并传于弟子，理由是“笔短一寸，落笔稳一分”，此后成为一支惯例。</p></li>
+          <li><span class="when">纪年第七十二载</span><h3>卷宗首次向山下公开</h3><p>玄门把部分无可回避的日常记录抄录成册，供山下三镇与来访者阅览，这也让无情道不再只是传闻。</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div class="seal">道</div>
+        <blockquote>
+          “心可以被人看见，不必被人否定。你若问我无情道究竟是什么，我只能说，它教人把话留半句，把灯挪近一点。”
+          <cite>——无道心玄门观道台手记 · 标记了无情道师尊一脉传述</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答：关于无情道与道心印的十个疑问</h2>
+        <p>以下问题多来自初次接触无道心玄门的访客，问题按日常咨询频率排序，点击即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">无情道是不是要求弟子完全没有感情？<span class="plus">+</span></button>
+          <div class="faq-a">不是。玄门典籍明确写着，无情道要求的是不被情绪驱使，而非挖掉情绪。标记了无情道师尊一脉更强调“承认在意”，认为只有先看见情绪，才谈得上从容处置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">道心印会永久留在身上吗？<span class="plus">+</span></button>
+          <div class="faq-a">道心印记录的是当下的动摇，会随心境变化而明暗起伏。玄门认为它的存在本身就是一种提醒，因此并不追求让它彻底消失，而是希望弟子能读懂它的来去。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么师尊三年不授课？<span class="plus">+</span></button>
+          <div class="faq-a">玄门的传道方式偏重观察与陪伴。弟子抄经旁听时，师尊的停顿本身就是课程的一部分。这种留白被写进传道条目，是标记了无情道师尊传承中最特别的一条。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">照镜台的规矩到底是什么？<span class="plus">+</span></button>
+          <div class="faq-a">核心只有一句“照见即算数”。能在镜前诚实说出自己的情绪指向，就算完成一次记录，不必急着改正或解释原因。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">山下人可以观看宗门卷宗吗？<span class="plus">+</span></button>
+          <div class="faq-a">可以。纪年第七十二载之后，玄门将部分日常记录抄录成册，向山下三镇与来访者开放阅览，这也是无情道逐渐被外界理解的原因之一。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">旧笔削短半寸有什么讲究？<span class="plus">+</span></button>
+          <div class="faq-a">一是落笔更稳，二是提醒记录者：写字是为了留存证据，不是宣泄情绪。这个细节常被用来解释标记了无情道师尊这一支的修行方式。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>联系与投稿：把你在玄门看到的一瞬写下来</h2>
+        <p>我们长期收集与无道心玄门相关的见闻、旧物照片与口述记录。若你曾在山下三镇听过相关故事，或对无情道的道心法则有自己的理解，欢迎投稿。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>投稿入口</h3>
+          <p>投稿内容建议控制在 300 至 800 字，附上一段你与观道台、旧笔或铜灯相关的小故事。文字朴素即可，不必修饰。</p>
+          <p style="margin-top:1rem;"><button class="btn btn-primary" id="openSubmit" type="button">打开投稿表</button></p>
+        </article>
+        <article class="card">
+          <h3>阅览与来访</h3>
+          <p>观道台每日卯时开放，申时闭台；卷宗阅览需提前一日报备。山下三镇旧约仍有效，雪前来的客人可在山门茶亭稍坐。</p>
+          <p style="margin-top:1rem;">通讯地址：东岭云脊无道心玄门卷宗处<br>值班时间：每日辰时至酉时</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>无道心玄门</h4>
+        <p>以无情道立宗，以道心印自省。标记了无情道师尊的故事仍在观道台的灯下继续，愿每一位来访者都能安静地看清自己的那一瞬心跳。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">宗门概览</a></li>
+          <li><a href="#doctrine">道心法则</a></li>
+          <li><a href="#archive">剧情档案</a></li>
+          <li><a href="#timeline">编年脉络</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>标记了无情道师尊</li>
+          <li>无道心玄门</li>
+          <li>无情道</li>
+          <li>道心印</li>
+          <li>观道台</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 无道心玄门 · 宗门设定档案</span>
+      <span>站内内容为设定整理，供读者阅览</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button id="toTop" type="button" aria-label="回到顶部">↑</button>
+  <a href="#contact" aria-label="前往联系与投稿">投</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" id="closeSubmit" aria-label="关闭投稿弹窗">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请留下你的见闻或口述记录，我们会整理后收入无道心玄门公开卷宗。</p>
+    <form id="submitForm">
+      <div class="form-row">
+        <label for="nick">署名</label>
+        <input id="nick" name="nick" type="text" placeholder="如：山下三镇访客" required>
+      </div>
+      <div class="form-row">
+        <label for="topic">主题</label>
+        <input id="topic" name="topic" type="text" placeholder="如：观道台的灯" required>
+      </div>
+      <div class="form-row">
+        <label for="body">内容</label>
+        <textarea id="body" name="body" placeholder="写下你在玄门看到的一瞬……" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"无道心玄门",
+  "url":"https://wudaoxin-xuanmen.example/",
+  "description":"标记了无情道师尊：无道心玄门的宗门背景、人物设定与剧情脉络。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"无道心玄门",
+    "url":"https://wudaoxin-xuanmen.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){
+      nav.classList.remove('open');burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('archiveList').addEventListener('click',function(e){
+    var btn=e.target.closest('.act');if(!btn)return;
+    if(btn.classList.contains('like')){
+      var n=btn.querySelector('.n');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');n.textContent=parseInt(btn.dataset.n,10);
+        showToast('已取消喜欢');
+      }else{
+        btn.classList.add('liked');n.textContent=parseInt(btn.dataset.n,10)+1;
+        showToast('感谢喜欢这份档案');
+      }
+    }else if(btn.classList.contains('fav')){
+      var on=btn.classList.toggle('on');
+      btn.innerHTML=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    }else if(btn.classList.contains('copy')){
+      var url=location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');});
+      }else{
+        var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);
+        t.select();document.execCommand('copy');document.body.removeChild(t);showToast('链接已复制');
+      }
+    }
+  });
+
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var posts=[].slice.call(document.querySelectorAll('#archiveList .post'));
+  var noResult=document.getElementById('noResult');
+  var currentFilter='全部',currentQuery='';
+
+  function applyFilter(){
+    var count=0;
+    posts.forEach(function(p){
+      var tags=p.dataset.tags||'';
+      var text=p.textContent||'';
+      var okTag=(currentFilter==='全部')||tags.indexOf(currentFilter)>-1;
+      var okQ=(!currentQuery)||text.indexOf(currentQuery)>-1||tags.indexOf(currentQuery)>-1;
+      var show=okTag&&okQ;
+      p.style.display=show?'':'none';
+      if(show)count++;
+    });
+    noResult.style.display=count?'none':'block';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.dataset.filter;applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=document.getElementById('q').value.trim();
+    applyFilter();
+    if(currentQuery)showToast(currentQuery?'已按“'+currentQuery+'”筛选':'已重置筛选');
+  });
+
+  [].slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var modal=document.getElementById('submitModal');
+  function openModal(){modal.classList.add('show');modal.setAttribute('aria-hidden','false');}
+  function closeModal(){modal.classList.remove('show');modal.setAttribute('aria-hidden','true');}
+  document.getElementById('openSubmit').addEventListener('click',openModal);
+  document.getElementById('closeSubmit').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('submitForm').addEventListener('submit',function(e){
+    e.preventDefault();closeModal();e.target.reset();showToast('投稿已收到，感谢你的记录');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
